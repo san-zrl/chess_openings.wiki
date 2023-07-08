@@ -11,7 +11,7 @@ re-boosted my playing level and so I thought I use their free data
 for this data science project on chess openings.
 
 [Lichess.org](https://lichess.org) is a free online chess server that provides an extensive
-data set on all games that have been played between Jan 2013 until
+data set on all games that have been played between January 2013 until
 today at the [Lichess.org open database](https://database.lichess.org/). At the time of writing, this
 data comprises almost 1.5TB.
 
@@ -40,7 +40,7 @@ research has been done, and less complex openings. In order to get reasonably si
 to map the individual opening to its opening system which is stored in a separate column.
 
 For this article, I picked a sample file containing the metadata of 121,322 Lichess games
-with 9 attribute each:
+with 9 attributes each:
 
 - `eco`: the [ECO code](https://en.wikipedia.org/wiki/Encyclopaedia_of_Chess_Openings)of the opening
 - `opening`: the opening name
@@ -54,7 +54,7 @@ The original PGN data also contained the player\'s Lichess user names. I strippe
 
 ## Q1: What are the most frequently used opening systems?
 
-This is the easiest of all questions to answer. We only have count the unique opening systems. The top-10
+This is the easiest of all questions to answer. We only have to count the unique opening systems. The top-10
 of this list is shown below. We see a mix of rare and complex opening systems
 which is due to the fact that the analysis was performed across all
 games independent of the players skill levels.
@@ -70,7 +70,7 @@ Rank 5 and 6 are examples of rare openings probably used by beginners.
 ## Q2: What are the most frequently used opening systems in different skill levels?
 
 Players have different skill level indicated by their ELO points. I grouped the players into four different
-group according to the ELO points
+groups according to the ELO points
 
 1. Beginners: ELO &le; 1200
 2. Intermediate: 1200 &lt; ELO &le; 1600
@@ -78,8 +78,8 @@ group according to the ELO points
 4. Expert: ELO &gt; 2000
 
 In order to classify games I computed the average of the ELO of the two opponents to get
-a classification of games. When we look at the distribution of opening system in the different
-games classes we see some changes.
+a classification of games. When we look at the distribution of opening systems in the different
+game classes we see some changes.
 
 In the beginners level, the King\'s Pawn Game dominates. In addition, we see rare and aggressive
 openings such as Scandinavian, Van\'t Kruijs, Hungarian and Kadas.
@@ -93,7 +93,7 @@ a decline.
 
 Intermediate players apparently pick more sophisticated
 openings and we can see the rise of the Queen\'s Pawn Game and the
-French Defense. In the intermediate level this evolution continues.
+French Defense. In the advanced level this evolution continues.
 The King\'s Pawn Game has completely disappeared from the top-10 list
 and common openings such as Sicilian, French, Queen\'s Pawn Game or
 the Caro-Cann system can be seen. In the top-10 list of openings on
@@ -132,15 +132,15 @@ often as with the runner-up French.
 
 ## Key Takeaways
 
-The overall distribute of opening systems show the mixture of preferred system
+The overall distribution of opening systems show the mixture of preferred system
 across all levels.
 
 When we break down per skill level the picture becomes clearer. The King'\s Pawn Game
 dominates in the beginner group, declines for intermediate players and finally disappears
-from the top-10 lists to be replaces by more sophisticated opening like Sicilian and French.
+from the top-10 list to be replaces by more sophisticated opening like Sicilian and French.
 
 The most successful opening systems at beginner level seem to be King\'s Pawn Game
-or Van\'t Kruijs for both Black and White. As intermediate level, players hove success with
+or Van\'t Kruijs for both Black and White. As intermediate level, players have success with
 Sicilian Defense, King\'s Pawn Game, French Defense, and Queen\'s Pawn Game without much
 difference between Black and White. At advanced level, King\'s Pawn is not successful anymore for White
 while Sicilian, French, and Queen\'s Pawn keep their strong positions.
