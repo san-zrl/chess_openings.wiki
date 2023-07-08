@@ -59,7 +59,7 @@ of this list is shown below. We see a mix of rare and complex opening systems
 which is due to the fact that the analysis was performed across all
 games independent of the players skill levels.
 
-[[(https://github.com/san-zrl/chess_openings/blob/main/images/Total_Distribution_of_Opening_Systems.jpg]]
+[[https://github.com/san-zrl/chess_openings/blob/main/images/Total_Distribution_of_Opening_Systems.jpg]]
 
 The first three ranks contain complex systems with many variants that
 are probably used by more experienced players. The King\'s Pawn Game
