@@ -2,6 +2,8 @@
   <img src="[images/Analyzing_Chess_Opening_Systems.jpg](https://github.com/san-zrl/chess_openings/blob/main/images/Analyzing_Chess_Opening_Systems.jpg)?raw=true"/>
 </p>
 
+[[/images/Analyzing_Chess_Opening_Systems.jpg]]
+
 # Chess Openings: How often they are played and what are their success rates?
 
 I am a chess player. I used to play a lot but when I was younger but then lost
