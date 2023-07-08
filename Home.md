@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="[images/Analyzing_Chess_Opening_Systems.jpg](https://github.com/san-zrl/chess_openings/blob/main/images/Analyzing_Chess_Opening_Systems.jpg)?raw=true"/>
+  <img src="images/Analyzing_Chess_Opening_Systems.jpg"/>
 </p>
 
 [[/images/Analyzing_Chess_Opening_Systems.jpg]]
