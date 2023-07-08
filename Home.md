@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/san-zrl/chess_openings/blob/main/images/Queens_Gambit_Declined.png"/>
+  <img src="https://github.com/san-zrl/chess_openings/blob/main/images/Queens_Gambit_Declined.png" width="500" height="500"/>
 </p>
 
 # Chess Openings: How often they are played and what are their success rates?
