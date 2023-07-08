@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/Analyzing_Chess_Opening_Systems.jpg?raw=true"/>
+  <img src="[images/Analyzing_Chess_Opening_Systems.jpg](https://github.com/san-zrl/chess_openings/blob/main/images/Analyzing_Chess_Opening_Systems.jpg)?raw=true"/>
 </p>
 
 # Chess Openings: How often they are played and what are their success rates?
@@ -21,7 +21,7 @@ a data science study and investigated three key questions.
 
 1. **What are the most frequently used opening systems?**
 2. **What are the most frequently used opening systems in different skill levels?**
-3. **What are the most succeessful opening systems for White and Black per skill level?**
+3. **What are the most successful opening systems for White and Black per skill level?**
 
 ## The Data
 
@@ -38,7 +38,7 @@ I added an `opening_base` column that generalizes the particular opening to the 
 Chess openings are classified in a tree-like fashion. The tree starts at the opening system (e.g.,
 Queen\'s Pawn Game) and then names the variants and sub-variants (e.g., Queen's Pawn Game: Colle
 System, Anti-Colle). There are complex openings with lots of variants for which a lot of theoretical 
-esearch has been done, and less complex openings. In order to get reasonably sized classes, I decided
+research has been done, and less complex openings. In order to get reasonably sized classes, I decided
 to map the individual opening to its opening system which is stored in a separate column.
 
 For this article, I picked a sample file containing the metadata of 121,322 Lichess games
@@ -52,7 +52,7 @@ with 9 attribute each:
 - `time_control`: Time limit plus seconds added per move
 - `termination`: Reason for terminating the game as one of ['Normal', Time forfait'].
 
-The original PGN data also contained the playesr\'s Lichess user names. I stripped them for privacy reasons.
+The original PGN data also contained the player\'s Lichess user names. I stripped them for privacy reasons.
 
 ## Q1: What are the most frequently used opening systems?
 
@@ -71,8 +71,8 @@ Rank 5 and 6 are examples of rare openings probably used by beginners.
 
 ## Q2: What are the most frequently used opening systems in different skill levels?
 
-Players have different skill level indicated by ther ELO points. I grouped the players into four different
-group accoring to the ELO points
+Players have different skill level indicated by their ELO points. I grouped the players into four different
+group according to the ELO points
 
 1. Beginners: ELO &le; 1200
 2. Intermediate: 1200 &lt; ELO &le; 1600
@@ -80,10 +80,10 @@ group accoring to the ELO points
 4. Expert: ELO &gt; 2000
 
 In order to classify games I computed the average of the ELO of the two opponents to get
-a classification of games. When we look at the distribution of opening systemm in the different
-ganes classes we see some changes.
+a classification of games. When we look at the distribution of opening system in the different
+games classes we see some changes.
 
-In the beginners level, the King\'s Pawn Game dominates. In addition, we see rare and aggrassive
+In the beginners level, the King\'s Pawn Game dominates. In addition, we see rare and aggressive
 openings such as Scandinavian, Van\'t Kruijs, Hungarian and Kadas.
 These openings aim to outsmart the opponent quickly or luring him into
 a trap and can thus hardly be seen on tournament level. As we move
@@ -103,7 +103,7 @@ expert level, Sicilian advances its lead to more than 33%, leading by
 far over French with 15%. English and the Caro-Cann system got
 stronger and the Queen's Gambit Declined shows up.
 
-## Q3: What are the most succeessful opening systems for White and Black per skill level?
+## Q3: What are the most successful opening systems for White and Black per skill level?
 
 In the beginner level, for both Black and White King\'s Pawn Game
 or Van\'t Kruijs seem to be the recommended choice since White won
@@ -137,18 +137,18 @@ often as with the runner-up French.
 The overall distribute of opening systems show the mixture of preferred system
 across all levels.
 
-When we break down per skill level the picture becommes clearer. The King'\s Pawn Game
+When we break down per skill level the picture becomes clearer. The King'\s Pawn Game
 dominates in the beginner group, declines for intermediate players and finally disappears
 from the top-10 lists to be replaces by more sophisticated opening like Sicilian and French.
 
 The most successful opening systems at beginner level seem to be King\'s Pawn Game
 or Van\'t Kruijs for both Black and White. As intermediate level, players hove success with
-Sicilian Defense, King\'s Pawn Game, French Defense, and Queen\'s Pawn Game withour much
+Sicilian Defense, King\'s Pawn Game, French Defense, and Queen\'s Pawn Game without much
 difference between Black and White. At advanced level, King\'s Pawn is not successful anymore for White
 while Sicilian, French, and Queen\'s Pawn keep their strong positions.
 Sicilian seems very successful for Black. For expert level players, Sicilian seems to be the opening base of
 choice both for White and Black.
 
-As a player you should buid up a repertoire of your favourite openings from the open, half-open, and closed
-systems, study them well and practise them repeatedly against stornger players. As you become stronger you
+As a player you should build up a repertoire of your favourite openings from the open, half-open, and closed
+systems, study them well and practise them repeatedly against stronger players. As you become stronger you
 should switch to more complex systems.
