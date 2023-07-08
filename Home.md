@@ -2,8 +2,6 @@
   <img src="https://github.com/san-zrl/chess_openings/blob/main/images/Analyzing_Chess_Opening_Systems.jpg"/>
 </p>
 
-[[https://github.com/san-zrl/chess_openings/blob/main/images/Analyzing_Chess_Opening_Systems.jpg]]
-
 # Chess Openings: How often they are played and what are their success rates?
 
 I am a chess player. I used to play a lot but when I was younger but then lost
@@ -32,9 +30,7 @@ the moves made in the games plus timing and scoring information. It
 is tailored for chess engines to replay and analyze games. I was interested only
 in the metadata.  
 
-<p align="center">
-  <img alt="image" src="images/metadata.png">
-</p>
+[[https://github.com/san-zrl/chess_openings/blob/main/images/metadata.png]]
 
 I added an `opening_base` column that generalizes the particular opening to the root opening system.
 Chess openings are classified in a tree-like fashion. The tree starts at the opening system (e.g.,
